@@ -1,0 +1,17 @@
+{
+  "weights": [
+    -2.7976133236684273,
+    2.0130928579761287,
+    0.29003521064815113,
+    0.29478713431986364,
+    -1.5368091244524356,
+    2.5519063823960297,
+    -0.07097637973208658,
+    -0.20011681564988104
+  ],
+  "sigma": 0.8144008091279094,
+  "n_rows": 445,
+  "model": "logM ~ 1 + drift + log(fav_rate+0.005) + log(sess+0.5) + slope + r2 + log(level) + age/30, ridge 0.5, intercept unpenalised; fav_rate=favorites/visits; M=((outcome-visits)/30)/level; level=exp(fit)-1 floored at 1; sigma=sqrt(SSE/n)",
+  "level_mode": "expm1",
+  "m_mode": "gain30"
+}
